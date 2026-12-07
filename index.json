@@ -1,0 +1,64 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "SN",
+  "name": "Senegal"
+ },
+ "at": "2026-12-07T18:59:45Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 42563,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12821,
+   "bytes": 899772,
+   "south": 12.3227,
+   "north": 14.6789
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12806,
+   "bytes": 899743,
+   "south": 14.6788,
+   "north": 14.7487
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12518,
+   "bytes": 899767,
+   "south": 14.7486,
+   "north": 15.9444
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 4418,
+   "bytes": 332254,
+   "south": 15.9445,
+   "north": 16.7098
+  }
+ ],
+ "bytes": 3031536,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 9958,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 9958,
+    "bytes": 697664,
+    "south": 12.3097,
+    "north": 16.6643
+   }
+  ],
+  "bytes": 697664,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-sn",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 6311
+}
